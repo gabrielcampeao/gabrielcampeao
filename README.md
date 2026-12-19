@@ -39,7 +39,7 @@ I'm dedicating time to personal projects to strengthen my technical skills, with
 <h3 align="center">Languages & Frameworks</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,nestjs,nextjs,react,rust,laravel&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,nestjs,nextjs,react,rust,laravel,rattle&theme=dark" />
 </p>
 
 <h3 align="center">Databases</h3>
