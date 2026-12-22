@@ -22,6 +22,26 @@ I enjoy understanding how all the pieces fit together, not just making things wo
 
 ---
 
+## Selected Projects
+
+**AI engineering.** Four projects that build an assistant, protect it, attack it and train it.
+
+| Project | What it does | Measured result |
+| --- | --- | --- |
+| [raglab](https://github.com/gabrielcampeao/raglab) | Answers from your documents and checks each answer against its sources | Catches 134 of 160 made up answers on a public dataset |
+| [guardrails](https://github.com/gabrielcampeao/guardrails) | Decides what an AI agent may read, call and say | Attacks that worked fell from 34% to 11% |
+| [feint](https://github.com/gabrielcampeao/feint) | Attacks an AI agent and counts what got through | 675 attempts against a local model, all published |
+| [llm-finetuning-lora](https://github.com/gabrielcampeao/llm-finetuning-lora) | Teaches a small language model one task on a 4 GB GPU | 0% to 85.5% on 3,080 public questions |
+
+**Back end and infrastructure.**
+
+| Project | What it does |
+| --- | --- |
+| [teserach](https://github.com/gabrielcampeao/teserach) | Seat reservation in Rust on a three node k3s cluster with GitOps deploys |
+| [a-p-i](https://github.com/gabrielcampeao/a-p-i) | Incident response for several customers in NestJS, Prisma and BullMQ |
+
+---
+
 ## Currently
 
 I'm dedicating time to personal projects to strengthen my technical skills, with a focus on:
