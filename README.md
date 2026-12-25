@@ -10,11 +10,14 @@
 
 I work in web development, primarily on the back end, building APIs, integrating databases, and contributing to architectural decisions across the projects I work on. Along the way, I've gained experience with automation, enterprise systems, and cybersecurity-focused solutions.
 
+Outside of work, I build and test AI agents, with a focus on accuracy and security.
+
 I enjoy understanding how all the pieces fit together, not just making things work.
 
 **Technologies and tools I use:**
 
 - Node.js, TypeScript, NestJS, and Next.js
+- Python for AI projects
 - Git and GitHub for version control
 - MySQL, PostgreSQL, MongoDB, and Redis
 - Docker and Kubernetes for containerization and orchestration
@@ -30,6 +33,7 @@ I'm dedicating time to personal projects to strengthen my technical skills, with
 - Software architecture
 - Database design and optimization
 - CI/CD pipelines and automation
+- AI agents, their evaluation, and their security
 - AI-assisted software development
 
 ---
@@ -39,7 +43,7 @@ I'm dedicating time to personal projects to strengthen my technical skills, with
 <h3 align="center">Languages & Frameworks</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,nestjs,nextjs,react,rust,laravel,rattle&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,nestjs,nextjs,react,py,rust,laravel&theme=dark" />
 </p>
 
 <h3 align="center">Databases</h3>
@@ -71,6 +75,6 @@ I'm dedicating time to personal projects to strengthen my technical skills, with
 
 <p align="center">
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" />
 </p>
