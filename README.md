@@ -78,3 +78,4 @@ I'm dedicating time to personal projects to strengthen my technical skills, with
   <img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" />
 </p>
+
